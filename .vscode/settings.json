@@ -1,0 +1,5 @@
+{
+    "markdown.updateLinksOnFileMove.enableForDirectories": true,
+    "editor.defaultColorDecorators": "auto",
+    "editor.defaultFoldingRangeProvider": null
+}
